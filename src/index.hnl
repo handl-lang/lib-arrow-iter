@@ -6,6 +6,9 @@
 --- are interpreted by the v2 reference handler in the eval engine, not by
 --- Rust handls. The .hnl file declares the capability surface for the
 --- plugin system.
-cap "arrow_iter.while_step"
-cap "arrow_iter.for_step"
-cap "arrow_iter.fix_step"
+---
+--- P-015: the `cap` decls are now body-less `export` sig decls — the
+--- contract-only form; the loader derives `arrow_iter.<name>` caps.
+export while_step: Value
+export for_step: Value
+export fix_step: Value

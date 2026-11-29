@@ -4,5 +4,4 @@
   description: "Arrow iteration over sequences — Handl stdlib port.",
   license: "MIT",
   keywords: ["arrow", "iteration", "stdlib", "handl"],
-  homepage: "https://github.com/handl-lang/lib-arrow-iter",
-}
+  homepage: "https://github.com/handl-lang/lib-arrow-iter", test_coverage: "none" }
